@@ -73,152 +73,120 @@ driver.find_element(By.ID, "user-name")</pre>
   <div class="glass"><dl><dt>Bug ID</dt><dd>BUG_001 (sample)</dd><dt>Title</dt><dd>No error message when login is submitted with empty fields</dd><dt>Steps</dt><dd>1. Open the login page. 2. Leave both fields empty. 3. Click Login.</dd><dt>Expected</dt><dd>A required-field message is displayed.</dd><dt>Actual</dt><dd>Nothing happens.</dd><dt>Severity / Priority</dt><dd>Medium / Medium</dd><dt>Status</dt><dd>New</dd></dl></div>
 </section>
 
-<section id="education" class="reveal"><h2>Education</h2>
-  <div class="glass"><h3>B.Tech in Computer Science and Engineering</h3><p>Government College of Engineering and Textile Technology, Berhampore</p><p class="muted">Graduation year: [2026]</p></div>
-  
+
 <section id="education" class="education-section">
-  <div class="education-container">
+  <h2>Education</h2>
 
-    <span class="section-tag">MY BACKGROUND</span>
-    <h2>Education</h2>
-    <p class="education-subtitle">
-      My academic journey in Computer Science and Technology.
-    </p>
+  <div class="education-grid">
 
-    <div class="education-grid">
-
-      <!-- B.Tech -->
-      <div class="education-card">
-        <span class="education-year">2023 – 2026</span>
-        <h3>Bachelor of Technology (B.Tech)</h3>
-        <h4>Computer Science and Engineering</h4>
-        <p>
-          Government College of Engineering and Textile
-          Technology, Berhampore (MAKAUT)
-        </p>
-        <span class="education-score">CGPA: 6.83</span>
-      </div>
-
-      <!-- Diploma -->
-      <div class="education-card">
-        <span class="education-year">2021 – 2023</span>
-        <h3>Diploma</h3>
-        <h4>Computer Science and Technology</h4>
-        <p>Kaliachak Government Polytechnic</p>
-        <span class="education-score">Score: 65.10%</span>
-      </div>
-
-      <!-- Higher Secondary -->
-      <div class="education-card">
-        <span class="education-year">2019 – 2021</span>
-        <h3>Higher Secondary (H.S.)</h3>
-        <h4>Vocational Higher Secondary Education</h4>
-        <p>Kalitha High School</p>
-        <span class="education-score">Score: 78.40%</span>
-      </div>
-
+    <div class="education-card">
+      <span class="edu-year">2023 – 2026</span>
+      <h3>B.Tech in Computer Science and Engineering</h3>
+      <p>
+        Government College of Engineering and Textile
+        Technology, Berhampore (MAKAUT)
+      </p>
+      <span class="edu-score">CGPA: 6.83</span>
     </div>
+
+    <div class="education-card">
+      <span class="edu-year">2021 – 2023</span>
+      <h3>Diploma in Computer Science and Technology</h3>
+      <p>Kaliachak Government Polytechnic</p>
+      <span class="edu-score">Score: 65.10%</span>
+    </div>
+
+    <div class="education-card">
+      <span class="edu-year">2019 – 2021</span>
+      <h3>Higher Secondary (H.S.)</h3>
+      <p>Kalitha High School</p>
+      <span class="edu-score">Score: 78.40%</span>
+    </div>
+
   </div>
 </section>
 
 <style>
 .education-section {
-  padding: 80px 20px;
-  background: #f5f8fc;
-  font-family: Arial, sans-serif;
-}
-
-.education-container {
-  max-width: 1100px;
-  margin: auto;
-}
-
-.section-tag {
-  color: #2563eb;
-  font-size: 13px;
-  font-weight: bold;
-  letter-spacing: 2px;
+  padding: 30px 0;
+  background: transparent;
+  color: #f1f5f9;
+  font-family: inherit;
 }
 
 .education-section h2 {
   font-size: 36px;
-  color: #172033;
-  margin: 12px 0;
-}
-
-.education-subtitle {
-  color: #64748b;
-  margin-bottom: 35px;
-  line-height: 1.6;
+  font-weight: 700;
+  color: #f1f5f9;
+  margin-bottom: 22px;
 }
 
 .education-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  grid-template-columns: repeat(3, 1fr);
   gap: 22px;
 }
 
 .education-card {
-  background: white;
-  padding: 26px;
-  border-radius: 15px;
-  border: 1px solid #e2e8f0;
-  box-shadow: 0 8px 25px rgba(0,0,0,0.05);
-  transition: 0.3s ease;
+  background: rgba(10, 25, 48, 0.82);
+  border: 1px solid rgba(0, 220, 170, 0.35);
+  border-radius: 18px;
+  padding: 25px;
+  min-height: 220px;
+  transition: all 0.3s ease;
 }
 
 .education-card:hover {
   transform: translateY(-6px);
-  box-shadow: 0 12px 30px rgba(0,0,0,0.10);
+  border-color: #00e6b8;
+  box-shadow: 0 0 22px rgba(0, 230, 184, 0.15);
 }
 
-.education-year {
+.edu-year {
   display: inline-block;
-  background: #eff6ff;
-  color: #2563eb;
-  padding: 7px 12px;
-  border-radius: 20px;
-  font-size: 12px;
-  font-weight: bold;
+  color: #00e6b8;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 17px;
 }
 
 .education-card h3 {
+  color: #f1f5f9;
   font-size: 19px;
-  color: #172033;
-  margin: 18px 0 8px;
-}
-
-.education-card h4 {
-  font-size: 14px;
-  color: #2563eb;
-  margin-bottom: 12px;
+  line-height: 1.5;
+  margin: 0 0 13px;
 }
 
 .education-card p {
-  color: #64748b;
-  font-size: 14px;
+  color: #cbd5e1;
+  font-size: 15px;
   line-height: 1.7;
 }
 
-.education-score {
+.edu-score {
   display: inline-block;
-  margin-top: 12px;
-  padding: 9px 12px;
-  background: #f1f5f9;
-  border-radius: 7px;
-  color: #334155;
-  font-size: 13px;
-  font-weight: bold;
+  color: #00e6b8;
+  font-size: 14px;
+  font-weight: 700;
+  margin-top: 10px;
+}
+
+@media (max-width: 900px) {
+  .education-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
 
 @media (max-width: 600px) {
-  .education-section {
-    padding: 55px 15px;
+  .education-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .education-section h2 {
+    font-size: 30px;
   }
 }
 </style>
-
-</section>
 
 <section id="contact" class="reveal"><h2>Contact me</h2>
   <div class="glass contact">
